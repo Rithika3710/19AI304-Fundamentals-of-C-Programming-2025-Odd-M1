@@ -39,11 +39,7 @@ int main() {
 }
 
 # Output:
-Integer literal: 42
-Float literal: 3.140000
-Character literal: A
-String literal: Hello, World!
-
+<img width="1240" height="366" alt="image" src="https://github.com/user-attachments/assets/c2da4140-8dc9-4829-ba10-592e9fbe9d88" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -91,8 +87,11 @@ int main() {
 
 
 # Output:
-Value of macro constant PI: 3.14159
-Value of constant variable DAYS: 7
+<img width="1318" height="396" alt="image" src="https://github.com/user-attachments/assets/427f4813-b85b-4bd9-bf13-11c267f9990f" />
+
+
+
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -134,13 +133,11 @@ int main() {
     return 0;
 }
 # Output:
-Integer (int) value: 20
-Float (float) value: 5.900000
-Double (double) value: 123456.789012
-Character (char) value: AInteger (int) value: 20
-Float (float) value: 5.900000
-Double (double) value: 123456.789012
-Character (char) value: A
+<img width="1250" height="557" alt="image" src="https://github.com/user-attachments/assets/334e1829-a13b-49d0-9273-6a76637bc0c9" />
+
+
+
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
@@ -217,24 +214,11 @@ int main() {
 }
 
 # Output:
-Enter first integer: 10
-Enter second integer: 3
+<img width="540" height="610" alt="image" src="https://github.com/user-attachments/assets/676a2f81-426f-4ccd-9810-f68b4a0fb232" />
 
---- Arithmetic Operations ---
-Addition (10 + 3) = 13
-Subtraction (10 - 3) = 7
-Multiplication (10 * 3) = 30
-Division (10 / 3) = 3
-Remainder (10 % 3) = 1
 
---- Bitwise Operations ---
-Bitwise AND (10 & 3) = 2
-Bitwise OR (10 | 3) = 11
-Bitwise XOR (10 ^ 3) = 9
-Left Shift (10 << 1) = 20
-Right Shift (10 >> 1) = 5
-Bitwise NOT (~10) = -11
-Bitwise NOT (~3) = -4
+
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -301,17 +285,16 @@ int main() {
 }
 
 # Output:
-Enter a character: E
-'E' is a Vowel.
+<img width="331" height="128" alt="image" src="https://github.com/user-attachments/assets/acc91e34-b0f4-4d91-b858-9e78b7829852" />
 
-Enter a character: k
-'k' is a Consonant.
 
-Enter a character: 7
-'7' is a Digit.
+<img width="335" height="170" alt="image" src="https://github.com/user-attachments/assets/40f1e5f0-3fdd-4ac5-af17-dd8834a58cbf" />
 
-Enter a character: @
-'@' is a Special Symbol.
+
+<img width="328" height="177" alt="image" src="https://github.com/user-attachments/assets/3c889589-9b15-4889-a25d-9bef01801b31" />
+
+<img width="383" height="167" alt="image" src="https://github.com/user-attachments/assets/88201069-9b77-46cc-80bd-a16d2e3d99e5" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
