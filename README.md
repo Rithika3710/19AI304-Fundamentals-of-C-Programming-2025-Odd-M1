@@ -26,7 +26,25 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    
+    printf("Integer literal: %d\n", 42);
+    printf("Float literal: %f\n", 3.14);
+    printf("Character literal: %c\n", 'A');
+    printf("String literal: %s\n", "Hello, World!");
+
+    return 0;
+}
+
 # Output:
+Integer literal: 42
+Float literal: 3.140000
+Character literal: A
+String literal: Hello, World!
+
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +75,24 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+#include <stdio.h>
+
+#define PI 3.14159
+
+int main() {
+    const int DAYS = 7;
+
+    printf("Value of macro constant PI: %.5f\n", PI);
+    printf("Value of constant variable DAYS: %d\n", DAYS);
+
+    return 0;
+}
+
+
+
 # Output:
+Value of macro constant PI: 3.14159
+Value of constant variable DAYS: 7
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,9 +116,33 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
-# Output:
-# Result: 
+#include <stdio.h>
 
+int main() {
+    // Declaring and initializing variables of different data types
+    int age = 20;
+    float height = 5.9f;
+    double distance = 123456.789012;
+    char grade = 'A';
+
+    // Displaying the values using appropriate format specifiers
+    printf("Integer (int) value: %d\n", age);
+    printf("Float (float) value: %f\n", height);
+    printf("Double (double) value: %lf\n", distance);
+    printf("Character (char) value: %c\n", grade);
+
+    return 0;
+}
+# Output:
+Integer (int) value: 20
+Float (float) value: 5.900000
+Double (double) value: 123456.789012
+Character (char) value: AInteger (int) value: 20
+Float (float) value: 5.900000
+Double (double) value: 123456.789012
+Character (char) value: A
+# Result: 
+Thus, the program was implemented and executed successfully, and the required output was obtained.
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
 # Ex.No:4
@@ -120,7 +179,62 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    int a, b;
+
+    // Reading two integers from the user
+    printf("Enter first integer: ");
+    scanf("%d", &a);
+    printf("Enter second integer: ");
+    scanf("%d", &b);
+
+    // Arithmetic Operations
+    printf("\n--- Arithmetic Operations ---\n");
+    printf("Addition (%d + %d) = %d\n", a, b, a + b);
+    printf("Subtraction (%d - %d) = %d\n", a, b, a - b);
+    printf("Multiplication (%d * %d) = %d\n", a, b, a * b);
+
+    if (b != 0) {
+        printf("Division (%d / %d) = %d\n", a, b, a / b);
+        printf("Remainder (%d %% %d) = %d\n", a, b, a % b);
+    } else {
+        printf("Division and Remainder: Undefined (cannot divide by zero)\n");
+    }
+
+    // Bitwise Operations
+    printf("\n--- Bitwise Operations ---\n");
+    printf("Bitwise AND (%d & %d) = %d\n", a, b, a & b);
+    printf("Bitwise OR (%d | %d) = %d\n", a, b, a | b);
+    printf("Bitwise XOR (%d ^ %d) = %d\n", a, b, a ^ b);
+    printf("Left Shift (%d << 1) = %d\n", a, a << 1);
+    printf("Right Shift (%d >> 1) = %d\n", a, a >> 1);
+    printf("Bitwise NOT (~%d) = %d\n", a, ~a);
+    printf("Bitwise NOT (~%d) = %d\n", b, ~b);
+
+    return 0;
+}
+
 # Output:
+Enter first integer: 10
+Enter second integer: 3
+
+--- Arithmetic Operations ---
+Addition (10 + 3) = 13
+Subtraction (10 - 3) = 7
+Multiplication (10 * 3) = 30
+Division (10 / 3) = 3
+Remainder (10 % 3) = 1
+
+--- Bitwise Operations ---
+Bitwise AND (10 & 3) = 2
+Bitwise OR (10 | 3) = 11
+Bitwise XOR (10 ^ 3) = 9
+Left Shift (10 << 1) = 20
+Right Shift (10 >> 1) = 5
+Bitwise NOT (~10) = -11
+Bitwise NOT (~3) = -4
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -165,7 +279,39 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main() {
+    char ch;
+
+    printf("Enter a character: ");
+    scanf(" %c", &ch);
+
+    // Nested ternary operator to classify the character
+    ((ch >= 'A' && ch <= 'Z') || (ch >= 'a' && ch <= 'z'))
+        ? ((ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U' ||
+            ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u')
+               ? printf("'%c' is a Vowel.\n", ch)
+               : printf("'%c' is a Consonant.\n", ch))
+        : ((ch >= '0' && ch <= '9')
+               ? printf("'%c' is a Digit.\n", ch)
+               : printf("'%c' is a Special Symbol.\n", ch));
+
+    return 0;
+}
+
 # Output:
+Enter a character: E
+'E' is a Vowel.
+
+Enter a character: k
+'k' is a Consonant.
+
+Enter a character: 7
+'7' is a Digit.
+
+Enter a character: @
+'@' is a Special Symbol.
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
